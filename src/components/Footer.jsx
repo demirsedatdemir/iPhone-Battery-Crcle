@@ -8,7 +8,7 @@ const Footer = () => {
         <div>
           You can browse{" "}
           <a
-            href="https://github.com/tdsrmd"
+            href="https://github.com/demirsedatdemir"
             target="_blank"
             rel="noreferrer"
             className="underline"
@@ -17,7 +17,7 @@ const Footer = () => {
           </a>{" "}
           or you may like{" "}
           <a
-            href="https://github.com/tdsrmd/IphoneBatteryCrcle"
+            href="https://github.com/demirsedatdemir/iPhone-Battery-Crcle"
             target="_blank"
             rel="noreferrer"
             className="underline"
